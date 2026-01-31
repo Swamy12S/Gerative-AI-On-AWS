@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+
+# Lambda layer build folders
+python/
+boto3_layer/
+
+# Zipped artifacts
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# AWS credentials (safety)
+.aws/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
